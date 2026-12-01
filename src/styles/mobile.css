@@ -45,7 +45,8 @@
 
   .story-hero {
     height: 60vh;
-    background-position: center top;
+    /* Tint layer fills the hero; the photo shrinks so head and shoulders fit instead of just the face. */
+    background-size: 100% 100%, 150vw auto;
   }
   .story-content {
     margin: 0% 6%;

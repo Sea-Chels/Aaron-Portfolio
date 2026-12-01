@@ -1,11 +1,15 @@
 .story-container {
   color: rgb(var(--light));
 }
+/* The photo's backdrop is pure black, so a black fill under the same tint makes the sides indistinguishable from it. */
 .story-hero {
   display: flex;
   height: 85vh;
   justify-content: center;
   align-items: center;
+  background-color: rgb(var(--shade));
+  background-repeat: no-repeat;
+  background-position: center top;
 }
 #story-title,
 .story-heading,
