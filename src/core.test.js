@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { must, MissingValueError } from './must';
 import { copyrightYears, isExternal } from './site';
-import { works, coverFor } from './works';
+import { works, worksMenuLayers, IDLE_COVER } from './works';
 import { coverStyle } from './covers';
 import { isActivationKey } from './keys';
 import { pageTitle } from './announce';
@@ -39,9 +39,10 @@ describe('works config', () => {
   it('resolves every image', () => {
     works.flatMap((w) => w.art).forEach((piece) => expect(piece.src).toBeTruthy());
   });
-  it('maps a hovered slug to its cover and nothing to null', () => {
-    expect(coverFor(works[1].slug)).toBe(works[1].cover);
-    expect(coverFor(null)).toBeNull();
+  it('gives the Works menu one uniquely keyed layer per gallery plus the idle cover', () => {
+    const keys = worksMenuLayers.map((layer) => layer.key);
+    expect(new Set(keys).size).toBe(works.length + 1);
+    expect(keys).toContain(IDLE_COVER);
   });
 });
 

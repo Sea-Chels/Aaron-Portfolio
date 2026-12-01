@@ -27,6 +27,8 @@
   --focus-offset: 3px;
 
   --fade-in: 2s;
-  --cover-fade: 2s;
+  --cover-fade: 0.7s;
+  --cover-settle: 1.6s;
+  --cover-zoom: 1.04;
   --hover-fade: 0.2s;
 }

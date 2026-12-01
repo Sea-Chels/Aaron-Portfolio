@@ -1,3 +1,8 @@
+/* Its own stacking context so the cover layers sit behind the content but above the page. */
+.home-main-container {
+  position: relative;
+  isolation: isolate;
+}
 #home-container {
   display: flex;
   justify-content: center;

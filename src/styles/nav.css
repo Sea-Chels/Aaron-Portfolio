@@ -61,7 +61,4 @@
   .works-menu-item {
     transition: border-bottom var(--hover-fade);
   }
-  .works-menu.is-hovered {
-    transition: var(--cover-fade) ease-in;
-  }
 }

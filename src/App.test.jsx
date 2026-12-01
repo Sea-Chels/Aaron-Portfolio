@@ -77,13 +77,29 @@ describe('contact links', () => {
   });
 });
 
-describe('Works menu', () => {
-  it('swaps the background when a gallery link is focused', () => {
+const activeCover = (root) => {
+  const active = root.querySelectorAll('.cover-layer.is-active');
+  expect(active).toHaveLength(1);
+  return active[0].style.getPropertyValue('--cover-image');
+};
+
+describe('hover backgrounds', () => {
+  it('cross-fades the Works menu to a gallery cover on focus and back on blur', () => {
     renderAt('/works');
     const menu = document.querySelector('.works-menu');
-    const before = menu.style.getPropertyValue('--cover-image');
-    fireEvent.focus(screen.getByRole('link', { name: works[0].label }));
-    expect(menu.style.getPropertyValue('--cover-image')).not.toBe(before);
-    expect(menu).toHaveClass('is-hovered');
+    const idle = activeCover(menu);
+    const link = screen.getByRole('link', { name: works[0].label });
+    fireEvent.focus(link);
+    expect(activeCover(menu)).toBe(`url("${works[0].cover.image}")`);
+    fireEvent.blur(link);
+    expect(activeCover(menu)).toBe(idle);
+  });
+
+  it('cross-fades the home background when the title link is focused', () => {
+    renderAt('/');
+    const home = document.querySelector('.home-main-container');
+    const idle = activeCover(home);
+    fireEvent.focus(screen.getByRole('link', { name: 'SPUD MD' }));
+    expect(activeCover(home)).not.toBe(idle);
   });
 });

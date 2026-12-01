@@ -32,6 +32,34 @@ body {
   background-image: var(--cover-overlay, none), var(--cover-image);
 }
 
+/* Stacked full-bleed backgrounds; only the active layer is visible. The parent must be a stacking context. */
+.cover-stack,
+.cover-layer {
+  position: absolute;
+  inset: 0;
+}
+.cover-stack {
+  z-index: -1;
+  overflow: hidden;
+}
+.cover-layer {
+  opacity: 0;
+}
+.cover-layer.is-active {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cover-layer {
+    transform: scale(var(--cover-zoom));
+    transition:
+      opacity var(--cover-fade) ease-in-out,
+      transform var(--cover-settle) ease-out;
+  }
+  .cover-layer.is-active {
+    transform: scale(1);
+  }
+}
+
 .not-found {
   text-align: center;
   background-color: rgb(var(--light));

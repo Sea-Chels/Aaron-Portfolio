@@ -71,4 +71,10 @@ export const works = [
 
 export const workPath = (work) => `/works/${work.slug}`;
 
-export const coverFor = (slug, list = works) => list.find((work) => work.slug === slug)?.cover ?? null;
+export const IDLE_COVER = 'idle';
+
+// The Works menu's backgrounds: its idle cover plus one per gallery, keyed by slug.
+export const worksMenuLayers = [
+  { key: IDLE_COVER, cover: covers.worksMenu },
+  ...works.map((work) => ({ key: work.slug, cover: work.cover })),
+];
