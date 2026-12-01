@@ -1,0 +1,27 @@
+#home-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20vh;
+  padding-bottom: 50vh;
+}
+.home-title {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+}
+#home-text {
+  display: block;
+  text-decoration: none;
+  font-family: var(--display-font);
+  color: rgb(var(--light));
+  font-size: var(--title-size);
+  text-align: center;
+  transform: scale(1, 1.25);
+}
+.home-text-label {
+  display: block;
+  margin: 1em 0;
+}
+#home-text:hover .home-text-label {
+  border-bottom: rgb(var(--light)) solid 1px;
+}

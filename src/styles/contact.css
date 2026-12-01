@@ -1,0 +1,29 @@
+.contact {
+  background-color: rgb(var(--dark));
+  color: rgb(var(--light));
+  min-height: 100vh;
+}
+.contact-content {
+  text-align: center;
+  padding: 0% 10%;
+}
+.contact-content > p {
+  margin: 0px 20%;
+}
+.contact-title {
+  font-family: var(--heading-font);
+}
+.icon-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: var(--icon-size);
+  margin: 20vh;
+}
+.icons {
+  padding: 0px var(--gutter);
+  color: rgb(var(--light));
+}
+.icons:hover {
+  color: rgb(var(--pop));
+}
