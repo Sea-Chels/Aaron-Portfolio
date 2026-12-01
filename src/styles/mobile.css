@@ -1,0 +1,82 @@
+/* Every small-screen override lives here so the breakpoint is written once. */
+@media (max-width: 700px) {
+  :root {
+    --title-size: 2em;
+    --icon-size: 2.25em;
+    --thumb-size: 42vw;
+    --gutter: 10px;
+    --page-inset: 5%;
+  }
+
+  .full-topbar {
+    grid-template-columns: auto 1fr;
+  }
+  .full-topbar > a > img {
+    height: 72px;
+    width: 72px;
+  }
+  .top-nav-links {
+    flex-wrap: wrap;
+    margin: 20px 8px 0px 0px;
+  }
+  .top-nav-item {
+    padding: 10px 6px;
+  }
+
+  .works-menu-links {
+    flex-direction: column;
+    gap: 1em;
+    padding: 20vh 0vh;
+  }
+
+  .work-title {
+    justify-content: center;
+    padding-right: 0;
+  }
+  .art-content {
+    padding: 0px 2%;
+  }
+  .coming-soon {
+    padding-right: 0;
+  }
+  .coming-soon img {
+    height: 40vh;
+  }
+
+  .story-hero {
+    height: 60vh;
+    /* Tint layer fills the hero; the photo shrinks so head and shoulders fit instead of just the face. */
+    background-size: 100% 100%, 150vw auto;
+  }
+  .story-content {
+    margin: 0% 6%;
+  }
+  #story-title,
+  .story-heading {
+    line-height: 1.2;
+  }
+
+  .contact-content {
+    padding: 0% 6%;
+  }
+  .contact-content > p {
+    margin: 0;
+  }
+  .icon-container {
+    margin: 10vh 0;
+  }
+
+  .footer-container {
+    padding: 10% 6%;
+  }
+  .ft-contact {
+    flex-direction: column;
+  }
+  .ft-contact-item > p,
+  .ft-label {
+    line-height: 1.4;
+  }
+  .ft-label {
+    margin: 0.5em 0 0;
+  }
+}

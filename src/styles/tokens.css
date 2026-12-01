@@ -1,0 +1,34 @@
+/* Colors are stored as RGB channels so alpha variants derive from them: rgb(var(--light) / 0.5). */
+:root {
+  --light: 255 255 255;
+  --dark: 33 26 26;
+  --pop: 229 110 26;
+  --shade: 0 0 0;
+  --warm-deep: 84 53 6;
+  --warm-pale: 191 157 132;
+  --leaf: 169 255 151;
+
+  --heading-font: 'Nanum Myeongjo', serif;
+  --display-font: 'Chakra Petch', sans-serif;
+  --body-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell',
+    'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+
+  --title-size: 3em;
+  --icon-size: 3em;
+  --thumb-size: 265px;
+  --gutter: 20px;
+  --page-inset: 15%;
+
+  --overlay-shade: linear-gradient(0deg, rgb(var(--shade) / 0.3), rgb(var(--shade) / 0.4));
+  --overlay-warm: linear-gradient(0deg, rgb(var(--warm-deep) / 0.6), rgb(var(--warm-pale) / 0.5));
+  --overlay-leaf: linear-gradient(0deg, rgb(var(--shade) / 0.3), rgb(var(--leaf) / 0.3));
+
+  --focus-ring: 3px solid rgb(var(--pop));
+  --focus-offset: 3px;
+
+  --fade-in: 2s;
+  --cover-fade: 0.7s;
+  --cover-settle: 1.6s;
+  --cover-zoom: 1.04;
+  --hover-fade: 0.2s;
+}

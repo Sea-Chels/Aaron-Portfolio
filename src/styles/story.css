@@ -1,0 +1,29 @@
+.story-container {
+  color: rgb(var(--light));
+}
+/* The photo's backdrop is pure black, so a black fill under the same tint makes the sides indistinguishable from it. */
+.story-hero {
+  display: flex;
+  height: 85vh;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(var(--shade));
+  background-repeat: no-repeat;
+  background-position: center top;
+}
+#story-title,
+.story-heading,
+.divider {
+  text-align: center;
+  font-family: var(--heading-font);
+  font-size: var(--title-size);
+  line-height: 0px;
+}
+.story-content {
+  margin: 0% 30%;
+  line-height: 25px;
+}
+.story-heading {
+  padding-top: 5%;
+  margin: 0.67em 0;
+}
