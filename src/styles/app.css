@@ -30,6 +30,8 @@ body {
 /* Background image layered under an optional tint; pages set --cover-image and --cover-overlay. */
 .cover {
   background-image: var(--cover-overlay, none), var(--cover-image);
+  background-size: var(--cover-size, auto);
+  background-position: var(--cover-position, 0 0);
 }
 
 /* Stacked full-bleed backgrounds; only the active layer is visible. The parent must be a stacking context. */

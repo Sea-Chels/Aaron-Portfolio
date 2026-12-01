@@ -53,6 +53,16 @@ describe('coverStyle', () => {
       '--cover-overlay': 'var(--overlay-shade)',
     });
   });
+  it('scales only covers marked to fit, around their focus point', () => {
+    expect(coverStyle({ image: 'a.jpg', overlay: null, fit: 'cover' })).toMatchObject({
+      '--cover-size': 'cover',
+      '--cover-position': 'center',
+    });
+    expect(coverStyle({ image: 'a.jpg', overlay: null, fit: 'cover', focus: '15% center' })['--cover-position']).toBe(
+      '15% center'
+    );
+    expect(coverStyle({ image: 'a.jpg', overlay: null })).not.toHaveProperty('--cover-size');
+  });
   it('uses no overlay when none is named', () => {
     expect(coverStyle({ image: 'a.jpg', overlay: null })['--cover-overlay']).toBe('none');
   });
