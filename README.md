@@ -1,25 +1,35 @@
-# React.js Portfolio
+# Spud MD Portfolio
 
-Hello! This is my portfolio. It displays this artists' work, and their history. 
+A React portfolio showing Spud MD's walls, illustrations and canvases, plus his story and contact links.
 
-To get started using this repository, please see the details below.
+Live at **https://sea-chels.github.io/Aaron-Portfolio/** (until `www.spudmd.com` is renewed).
 
-# Getting Started
+## Commands
 
-### `npm i`
+| Command | What it does |
+| --- | --- |
+| `npm i` | Install dependencies |
+| `npm run dev` | Dev server on **http://localhost:4517/Aaron-Portfolio/** (port is pinned; fails if taken) |
+| `npm test` | Run the test suite once (Vitest) |
+| `npm run build` | Production build into `dist/` |
+| `npm run preview` | Serve `dist/` on port 4517 |
+| `npm run deploy` | Test, build, and publish `dist/` to the `gh-pages` branch |
 
-In order to run this on your local machine, you will need to install all of the dependencies associated with this project. Some dependencies include but are not limited to: 
+## Where things live
 
-    - React / React DOM
-    - Ant Design UI package
-    - NPM 
+- `src/works.js` — every gallery (slug, title, cover, artwork + alt text). Add a gallery or a piece here; routes and the Works menu follow.
+- `src/site.js` — name, email and social links.
+- `src/covers.js` — background images and which overlay tint each uses.
+- `src/styles/tokens.css` — colors, fonts, sizes and overlay recipes. `mobile.css` holds every small-screen override.
+- `src/media/` — optimized WebP/JPEG images.
 
-### `npm start`
+## Moving back to www.spudmd.com
 
-Run 'npm start' to start the application up. You will see any lint errors in the console, and the local host will also reload when you make changes to the main application. 
+1. Set `BASE` to `'/'` in `vite.config.js`.
+2. Add `public/CNAME` containing `www.spudmd.com`.
+3. Point the domain's DNS at GitHub Pages and set the custom domain in the repo's Pages settings.
+4. `npm run deploy`.
 
-### Usage
+## Usage
 
-This is used as a simple and aesthetic portfolio website to display the strengths of an individual. Use the format freely, all artwork in this repository belongs to the artist and the artist alone.
-
-Any usage of the artwork in this repository commercial or otherwise is strictly prohibited.
+All artwork in this repository belongs to the artist. Any use of the artwork, commercial or otherwise, is prohibited.
